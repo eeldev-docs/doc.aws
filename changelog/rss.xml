@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>AWS Changelog</title>
+        <link>https://aws.eeldev.com/changelog</link>
+        <description>Release notes for eelDev AWS plugins</description>
+        <lastBuildDate>Thu, 12 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <item>
+            <title><![CDATA[AWS DYNAMODB 3.0.4]]></title>
+            <link>https://aws.eeldev.com/changelog/aws-dynamodb-3-0-4</link>
+            <guid>https://aws.eeldev.com/changelog/aws-dynamodb-3-0-4</guid>
+            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">GENERAL<a href="https://aws.eeldev.com/changelog/aws-dynamodb-3-0-4#general" class="hash-link" aria-label="Direct link to GENERAL" title="Direct link to GENERAL" translate="no">​</a></h2>
+<ul>
+<li class="">bVerifySSL is now on by default</li>
+<li class="">Every node now calls its callback, including when the client is invalid or the platform is unsupported.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://aws.eeldev.com/changelog/aws-dynamodb-3-0-4#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class=""><code>QueryAll</code> and <code>ScanAll</code> follow every page and merge the results, with an optional <code>MaxPages</code> limit.</li>
+<li class="">Attribute helper nodes under <strong>AWS &gt; DynamoDB &gt; Attributes</strong> to make and read strings, numbers, booleans, null, binary, sets, maps and lists.</li>
+<li class="">The <code>LogAws</code> setting under [Core.Log] now accepts a level: <code>Off</code>, <code>Error</code>, <code>Warning</code>, <code>Info</code>, <code>Debug</code> or <code>Trace</code>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixes">Fixes<a href="https://aws.eeldev.com/changelog/aws-dynamodb-3-0-4#fixes" class="hash-link" aria-label="Direct link to Fixes" title="Direct link to Fixes" translate="no">​</a></h2>
+<ul>
+<li class="">Numbers keep full precision. Previously they were truncated to 32-bit integers or rounded through doubles.</li>
+<li class="">The error enum is in sync with the AWS SDK, so errors are reported correctly.</li>
+<li class="">The AWS SDK is shut down cleanly when the module unloads.</li>
+<li class="">A missing SDK DLL on Windows logs an error instead of crashing.</li>
+<li class="">Fixed a crash when a client object was destroyed while it was still being created.</li>
+<li class="">Android no longer requests the WRITE_EXTERNAL_STORAGE permission.</li>
+</ul>]]></content:encoded>
+            <category>DynamoDB</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT SERVER 2.1.4]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-server-2-1-4</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-server-2-1-4</guid>
+            <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">GENERAL<a href="https://aws.eeldev.com/changelog/gamelift-server-2-1-4#general" class="hash-link" aria-label="Direct link to GENERAL" title="Direct link to GENERAL" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed a crash and failed authentication on Anywhere fleets when the AuthToken or keys were long</li>
+<li class="">Keys and tokens are no longer written to the process environment variables or to the log</li>
+<li class="">A second game session in the same server process is now activated correctly</li>
+<li class="">Fixed a crash on startup when the GameLift object had no World</li>
+<li class="">Errors are now logged as Error, with the message from GameLift</li>
+<li class=""><strong>GetComputeCertificate</strong> Returns the TLS certificate path and the compute name</li>
+<li class=""><strong>GetFleetRoleCredentials:</strong> Returns temporary AWS credentials from the fleet’s IAM role</li>
+<li class="">New <strong>bValidatePlayerSessions</strong> setting. When enabled, the PlayerSessionId is validated automatically when a player connects, and the session is released when the player leaves</li>
+<li class="">New <strong>ValidatePlayerLogin</strong> event that lets Blueprint reject a player by returning an error message</li>
+<li class="">New <strong>GetPlayerSessionId</strong>() function</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT CLIENT 3.0.5]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-client-3-0-5</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-client-3-0-5</guid>
+            <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL FIXES]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general-fixes">GENERAL FIXES<a href="https://aws.eeldev.com/changelog/gamelift-client-3-0-5#general-fixes" class="hash-link" aria-label="Direct link to GENERAL FIXES" title="Direct link to GENERAL FIXES" translate="no">​</a></h2>
+<ul>
+<li class="">Calling a node before the client object is ready no longer crashes the game, throws a log instead</li>
+<li class="">Fixed region names in player latency maps being converted incorrectly</li>
+<li class="">Get Log File Path Name now returns the correct log file path.</li>
+<li class="">The client configuration and credentials are now freed when the client object is destroyed</li>
+<li class="">The loader logs an error if one of the libraries fails to load, instead of failing silently</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT CLIENT 3.0.3]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-client-3-0-3</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-client-3-0-3</guid>
+            <pubDate>Wed, 04 Mar 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-client-3-0-3#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed a compiling error when using UE 5.7 in certain configurations</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT CLIENT 3.0.2]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-client-3-0-2</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-client-3-0-2</guid>
+            <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-client-3-0-2#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.7</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT SERVER 2.1.3]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-server-2-1-3</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-server-2-1-3</guid>
+            <pubDate>Tue, 10 Jun 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-server-2-1-3#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Updated AWS Server SDK to version 5.3.0</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[AWS PLUGINS 3.0.0]]></title>
+            <link>https://aws.eeldev.com/changelog/aws-plugins-3-0-0</link>
+            <guid>https://aws.eeldev.com/changelog/aws-plugins-3-0-0</guid>
+            <pubDate>Fri, 07 Mar 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/aws-plugins-3-0-0#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">All AWS plugins has been updated to version 3.0.0</li>
+<li class="">The update includes a new version of the AWS SDK: <strong>1.11.515</strong></li>
+<li class="">The newer versions are <strong>NOT COMPATIBLE</strong> with older versions of the plugin(s), all AWS plugins must use 3.0 and later.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="android"><strong>Android</strong><a href="https://aws.eeldev.com/changelog/aws-plugins-3-0-0#android" class="hash-link" aria-label="Direct link to android" title="Direct link to android" translate="no">​</a></h2>
+<ul>
+<li class="">Supported Engine Versions: <strong>5.4</strong> and <strong>5.5</strong></li>
+<li class="">Current SDK 34+</li>
+<li class="">Older engine versions do not meet Google Play Store API requirements</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="iosiphone"><strong>IOS/IPHONE</strong><a href="https://aws.eeldev.com/changelog/aws-plugins-3-0-0#iosiphone" class="hash-link" aria-label="Direct link to iosiphone" title="Direct link to iosiphone" translate="no">​</a></h2>
+<ul>
+<li class="">Supported Engine Versions: <strong>5.4</strong> and <strong>5.5</strong></li>
+<li class="">Xcode 15+, IOS 17 SDK</li>
+<li class="">Older engine versions do not meet Apple Store API requirements</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="macos"><strong>MacOS</strong><a href="https://aws.eeldev.com/changelog/aws-plugins-3-0-0#macos" class="hash-link" aria-label="Direct link to macos" title="Direct link to macos" translate="no">​</a></h2>
+<ul>
+<li class="">Unreal Engine <strong>5.2</strong> and later</li>
+</ul>]]></content:encoded>
+            <category>CloudTrail</category>
+            <category>CloudWatch</category>
+            <category>Cognito</category>
+            <category>DynamoDB</category>
+            <category>GameLift</category>
+            <category>Lambda</category>
+            <category>Polly</category>
+            <category>S3</category>
+            <category>Secrets Manager</category>
+            <category>SNS</category>
+            <category>SQS</category>
+            <category>STS</category>
+            <category>Translate</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT CLIENT 2.0.9 DYNAMODB 2.0.9]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-client-2-0-9-dynamodb-2-0-9</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-client-2-0-9-dynamodb-2-0-9</guid>
+            <pubDate>Thu, 27 Feb 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-client-2-0-9-dynamodb-2-0-9#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Renamed the FOnTagResourceCallback delegate</li>
+</ul>]]></content:encoded>
+            <category>DynamoDB</category>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT SERVER 2.1.2]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-server-2-1-2</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-server-2-1-2</guid>
+            <pubDate>Thu, 30 Jan 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-server-2-1-2#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Updated SDK to version 5.2.0</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT SERVER 2.1.1]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-server-2-1-1</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-server-2-1-1</guid>
+            <pubDate>Thu, 03 Oct 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-server-2-1-1#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Updated SDK version to 5.1.3</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFTSERVER 2.0.9]]></title>
+            <link>https://aws.eeldev.com/changelog/gameliftserver-2-0-9</link>
+            <guid>https://aws.eeldev.com/changelog/gameliftserver-2-0-9</guid>
+            <pubDate>Tue, 28 May 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gameliftserver-2-0-9#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Callbacks in the gamelift server object will now execute on the game thread</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[COGNITO 1.0.9]]></title>
+            <link>https://aws.eeldev.com/changelog/cognito-1-0-9-2</link>
+            <guid>https://aws.eeldev.com/changelog/cognito-1-0-9-2</guid>
+            <pubDate>Mon, 27 May 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">GENERAL<a href="https://aws.eeldev.com/changelog/cognito-1-0-9-2#general" class="hash-link" aria-label="Direct link to GENERAL" title="Direct link to GENERAL" translate="no">​</a></h2>
+<ul>
+<li class="">Added a utility function to generate secret hashes for Cognito <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/signing-up-users-in-your-app.html#cognito-user-pools-computing-secret-hash" target="_blank" rel="noopener noreferrer" class="">https://docs.aws.amazon.com/cognito/latest/developerguide/signing-up-users-in-your-app.html#cognito-user-pools-computing-secret-hash</a></li>
+</ul>
+<p><img decoding="async" loading="lazy" src="https://aws.eeldev.com/assets/images/01-screenshot-2024-05-27-152745-0252eb7012fcfd694a29779b3140abaa.png" width="1097" height="527" class="img_ev3q"></p>]]></content:encoded>
+            <category>Cognito</category>
+        </item>
+        <item>
+            <title><![CDATA[POLLY 2.0.8]]></title>
+            <link>https://aws.eeldev.com/changelog/polly-2-0-8</link>
+            <guid>https://aws.eeldev.com/changelog/polly-2-0-8</guid>
+            <pubDate>Wed, 24 Apr 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/polly-2-0-8#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.4</li>
+</ul>]]></content:encoded>
+            <category>Polly</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT SERVER 2.0.8]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-server-2-0-8</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-server-2-0-8</guid>
+            <pubDate>Tue, 23 Apr 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-server-2-0-8#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.4</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[S3 2.0.6]]></title>
+            <link>https://aws.eeldev.com/changelog/s3-2-0-6</link>
+            <guid>https://aws.eeldev.com/changelog/s3-2-0-6</guid>
+            <pubDate>Fri, 01 Mar 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/s3-2-0-6#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Renamed EJSONType to ES3JSONType so it no longer conflicts with an engine enum</li>
+</ul>]]></content:encoded>
+            <category>S3</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT SERVER 2.0.7]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-server-2-0-7</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-server-2-0-7</guid>
+            <pubDate>Thu, 15 Feb 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-server-2-0-7#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Updated GameLiftServer SDK to 5.1.2</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT SERVER 2.0.6]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-server-2-0-6</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-server-2-0-6</guid>
+            <pubDate>Fri, 08 Dec 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-server-2-0-6#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Updated ServerSDK version to 5.1.1</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT 2.0.8]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-2-0-8</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-2-0-8</guid>
+            <pubDate>Sun, 15 Oct 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-2-0-8#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed a missing <strong>Location</strong> parameter in the <strong>SearchGameSessionsRequest</strong> struct</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT CLIENT 2.0.7]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-client-2-0-7</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-client-2-0-7</guid>
+            <pubDate>Wed, 06 Sep 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-client-2-0-7#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.3</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[LAMBDA 2.0.5]]></title>
+            <link>https://aws.eeldev.com/changelog/lambda-2-0-5</link>
+            <guid>https://aws.eeldev.com/changelog/lambda-2-0-5</guid>
+            <pubDate>Wed, 06 Sep 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/lambda-2-0-5#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.3</li>
+</ul>]]></content:encoded>
+            <category>Lambda</category>
+        </item>
+    </channel>
+</rss>

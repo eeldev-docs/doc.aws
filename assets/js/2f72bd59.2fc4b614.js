@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkwebsite=globalThis.webpackChunkwebsite||[]).push([[15832],{79990:e=>{e.exports=JSON.parse('{"metadata":{"permalink":"/changelog","page":1,"postsPerPage":10,"totalPages":27,"totalCount":269,"nextPage":"/changelog/page/2","blogDescription":"Release notes for eelDev AWS plugins","blogTitle":"AWS Changelog"}}')}}]);
