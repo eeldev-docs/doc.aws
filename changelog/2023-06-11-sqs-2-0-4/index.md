@@ -1,0 +1,18 @@
+---
+title: "SQS 2.0.4"
+slug: sqs-2-0-4
+tags: ["SQS"]
+---
+
+## **GENERAL**
+
+- Updated Android Libs to link against the proper NDK version that Unreal Engine 5.x uses
+- “**Get SQS Object**” function has been **deprecated/removed** and you will now have to save the callback object after creating the **SQS Client**.
+
+![](<./01-init_sqs.png>)
+
+- Added function to generate AWS UUID strings
+
+![](<./02-generate_uuid.png>)
+
+![](<./03-screenshot-2023-06-11-185555.png>)

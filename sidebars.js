@@ -44,6 +44,11 @@ const sidebars = {
       id: 'introduction'
     },
     {
+      type: 'link',
+      label: 'Changelog',
+      href: '/changelog',
+    },
+    {
       type: 'category',
       label: 'Plugins',
       collapsible: false,
