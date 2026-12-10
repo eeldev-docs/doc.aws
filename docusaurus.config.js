@@ -54,6 +54,10 @@ const config = {
             description: 'Release notes for eelDev AWS plugins',
           },
         },
+        gtag: {
+          trackingID: 'G-QBJTMVCFTG',
+          anonymizeIP: true,
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
