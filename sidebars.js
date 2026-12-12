@@ -170,28 +170,6 @@ const sidebars = {
         },
         {
           type: 'category',
-          label: 'Lambda',
-          link: {type: 'doc', id: 'plugins/lambda/intro'},
-          items: [
-            'plugins/lambda/intro',
-            'plugins/lambda/getting_started',
-            'plugins/lambda/invoking',
-            'plugins/lambda/logging',
-            'plugins/lambda/purchase',
-            {
-              type: 'link',
-              label: 'Example Project',
-              href: 'https://github.com/eeldev-ue4/Lambda_Example/releases'
-            },
-            {
-              type: 'link',
-              label: 'API Documentation',
-              href: 'https://docs.aws.amazon.com/lambda/latest/api/welcome.html'
-            },
-          ],
-        },
-        {
-          type: 'category',
           label: 'Polly',
           link: {type: 'doc', id: 'plugins/polly/intro'},
           items: [
