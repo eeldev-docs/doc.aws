@@ -170,28 +170,6 @@ const sidebars = {
         },
         {
           type: 'category',
-          label: 'Polly',
-          link: {type: 'doc', id: 'plugins/polly/intro'},
-          items: [
-            'plugins/polly/intro',
-            'plugins/polly/getting_started',
-            'plugins/polly/text_to_speech',
-            'plugins/polly/logging',
-            'plugins/polly/purchase',
-            {
-              type: 'link',
-              label: 'Example Project',
-              href: 'https://github.com/eeldev-ue4/Polly_Example/releases'
-            },
-            {
-              type: 'link',
-              label: 'API Documentation',
-              href: 'https://docs.aws.amazon.com/polly/latest/dg/API_Reference.html'
-            },
-          ],
-        },
-        {
-          type: 'category',
           label: 'S3',
           link: {type: 'doc', id: 'plugins/s3/intro'},
           items: [

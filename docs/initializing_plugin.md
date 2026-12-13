@@ -14,7 +14,6 @@ Every plugin has a **client object** that all its nodes need. You create it once
 | Cognito (identity pools) | Create Cognito Identity Platform | Destroy Cognito Identity Object |
 | DynamoDB | Create Dynamo Db Object | Destroy Dynamo Db Object |
 | GameLift Client | Create Game Lift Object | Destroy Game Lift Object |
-| Polly | Create Polly Object | Destroy Polly Object |
 | S3 | Create Aws S3 Object | Destroy S3 Object |
 
 GameLift Server works differently. See [Using the Plugin](/plugins/gameliftserver/using_plugin) for it.

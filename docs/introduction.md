@@ -15,7 +15,6 @@ The eelDev AWS plugins let you use Amazon Web Services from Blueprint and C++ in
 | [DynamoDB](/plugins/dynamodb/intro) | Reading and writing items in a NoSQL database. |
 | [GameLift Client](/plugins/gameliftclient/intro) | The GameLift service API: game sessions, player sessions, matchmaking, fleets. |
 | [GameLift Server](/plugins/gameliftserver/intro) | Running your dedicated server on GameLift. |
-| [Polly](/plugins/polly/intro) | Turning text into speech that you can play in the game. |
 | [S3](/plugins/s3/intro) | Uploading and downloading files. |
 
 ## How the plugins work
