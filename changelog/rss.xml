@@ -9,55 +9,6 @@
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <item>
-            <title><![CDATA[POLLY 3.1.0]]></title>
-            <link>https://aws.eeldev.com/changelog/polly-3-1-0</link>
-            <guid>https://aws.eeldev.com/changelog/polly-3-1-0</guid>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[GENERAL]]></description>
-            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">GENERAL<a href="https://aws.eeldev.com/changelog/polly-3-1-0#general" class="hash-link" aria-label="Direct link to GENERAL" title="Direct link to GENERAL" translate="no">​</a></h2>
-<ul>
-<li class="">bVerifySSL is now on by default.</li>
-<li class="">Every node now calls its callback, including when the client is invalid, the request is invalid or the platform is unsupported.</li>
-<li class="">New default client settings: <code>RequestTimeoutMs</code> 10000, <code>TcpKeepAliveIntervalMs</code> 30000, <code>MaxRetries</code> 3 and 4 executor threads.</li>
-<li class="">The client can use the default AWS credentials chain or a named profile, not only static keys.</li>
-<li class="">Blueprint categories are now under <strong>AWS &gt; Polly</strong>.</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://aws.eeldev.com/changelog/polly-3-1-0#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
-<ul>
-<li class=""><code>Create Polly Client</code> async node that reports when the client is ready.</li>
-<li class=""><code>Synthesize Speech With Marks</code> returns the audio together with parsed speech marks (word, sentence, viseme and SSML).</li>
-<li class=""><code>Wait For Speech Synthesis Task</code> polls a task until it completes or fails.</li>
-<li class=""><code>Download Speech Synthesis Task Output</code> downloads the finished file from S3.</li>
-<li class="">Long texts are split automatically and played as one audio stream, and billed characters are reported.</li>
-<li class="">Optional streaming playback that starts before the whole response has arrived.</li>
-<li class="">Optional in-memory cache for repeated requests.</li>
-<li class=""><code>mp3</code> and <code>ogg_vorbis</code> output formats return the raw audio bytes.</li>
-<li class="">Sample rates 22050 and 24000 for mp3 and ogg_vorbis.</li>
-<li class="">String fields for engine, language code and voice id, so new values work without a plugin update.</li>
-<li class=""><code>DescribeVoices</code> and <code>ListSpeechSynthesisTasks</code> can follow every page and merge the results.</li>
-<li class="">Results include duration and whether they came from the cache.</li>
-<li class="">Helper nodes for text, speech marks, audio and the cache under <strong>AWS &gt; Polly</strong>.</li>
-<li class="">The <code>SdkLogLevel</code> setting under [AwsPolly] sets the AWS SDK log level: <code>Off</code>, <code>Error</code>, <code>Warning</code>, <code>Info</code>, <code>Debug</code> or <code>Trace</code>.</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixes">Fixes<a href="https://aws.eeldev.com/changelog/polly-3-1-0#fixes" class="hash-link" aria-label="Direct link to Fixes" title="Direct link to Fixes" translate="no">​</a></h2>
-<ul>
-<li class="">The error enum matches the real Polly service errors, so errors are reported correctly.</li>
-<li class="">The AWS SDK is shut down cleanly when the module unloads.</li>
-<li class="">Fixed a crash when a client object was destroyed while it was still being created.</li>
-<li class=""><code>Polly Audio</code> can be rewound and cleared, and no longer plays stale data.</li>
-<li class="">Android extracts cacert.pem from the APK so SSL verification works.</li>
-<li class="">Android no longer requests the WRITE_EXTERNAL_STORAGE permission.</li>
-<li class="">The build stops with a clear message when no prebuilt AWS libraries exist for the engine version.</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="breaking-changes">Breaking changes<a href="https://aws.eeldev.com/changelog/polly-3-1-0#breaking-changes" class="hash-link" aria-label="Direct link to Breaking changes" title="Direct link to Breaking changes" translate="no">​</a></h2>
-<ul>
-<li class=""><code>Sceheme</code> in the client configuration is renamed to <code>Scheme</code>. A core redirect keeps existing Blueprints working.</li>
-<li class="">The numeric values of <code>EPollyErrors</code> have changed. Compare against the enum names, not the numbers.</li>
-<li class=""><code>Create Polly Object</code> and <code>AWS UUID</code> are deprecated. Use <code>Create Polly Client</code> and <code>New Guid</code> instead.</li>
-</ul>]]></content:encoded>
-            <category>Polly</category>
-        </item>
-        <item>
             <title><![CDATA[S3 3.1.0]]></title>
             <link>https://aws.eeldev.com/changelog/s3-3-1-0</link>
             <guid>https://aws.eeldev.com/changelog/s3-3-1-0</guid>
@@ -236,7 +187,6 @@
             <category>DynamoDB</category>
             <category>GameLift</category>
             <category>Lambda</category>
-            <category>Polly</category>
             <category>S3</category>
             <category>Secrets Manager</category>
             <category>SNS</category>
@@ -307,18 +257,6 @@
             <category>Cognito</category>
         </item>
         <item>
-            <title><![CDATA[POLLY 2.0.8]]></title>
-            <link>https://aws.eeldev.com/changelog/polly-2-0-8</link>
-            <guid>https://aws.eeldev.com/changelog/polly-2-0-8</guid>
-            <pubDate>Wed, 24 Apr 2024 00:00:00 GMT</pubDate>
-            <description><![CDATA[GENERAL]]></description>
-            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/polly-2-0-8#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
-<ul>
-<li class="">Added support for Unreal Engine 5.4</li>
-</ul>]]></content:encoded>
-            <category>Polly</category>
-        </item>
-        <item>
             <title><![CDATA[GAMELIFT SERVER 2.0.8]]></title>
             <link>https://aws.eeldev.com/changelog/gamelift-server-2-0-8</link>
             <guid>https://aws.eeldev.com/changelog/gamelift-server-2-0-8</guid>
@@ -377,6 +315,30 @@
 <li class="">Fixed a missing <strong>Location</strong> parameter in the <strong>SearchGameSessionsRequest</strong> struct</li>
 </ul>]]></content:encoded>
             <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[GAMELIFT CLIENT 2.0.7]]></title>
+            <link>https://aws.eeldev.com/changelog/gamelift-client-2-0-7</link>
+            <guid>https://aws.eeldev.com/changelog/gamelift-client-2-0-7</guid>
+            <pubDate>Wed, 06 Sep 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/gamelift-client-2-0-7#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.3</li>
+</ul>]]></content:encoded>
+            <category>GameLift</category>
+        </item>
+        <item>
+            <title><![CDATA[LAMBDA 2.0.5]]></title>
+            <link>https://aws.eeldev.com/changelog/lambda-2-0-5</link>
+            <guid>https://aws.eeldev.com/changelog/lambda-2-0-5</guid>
+            <pubDate>Wed, 06 Sep 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://aws.eeldev.com/changelog/lambda-2-0-5#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.3</li>
+</ul>]]></content:encoded>
+            <category>Lambda</category>
         </item>
     </channel>
 </rss>
